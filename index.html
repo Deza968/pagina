@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vinicunca Journeys: tours profesionales en Cusco, Montaña de Colores, Ausangate, Pallay Poncho, Q'eswachaka, Quelccaya y Waqrapukara.">
+  <title>Vinicunca Journeys | Tours en Cusco</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Vinicunca Journeys inicio">
+        <img src="assets/logo-vinicunca.png" alt="Vinicunca Journeys">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-panel">
+        <a href="index.html" data-i18n="navHome">Inicio</a>
+        <a href="#tours" data-i18n="navTours">Tours</a>
+        <a href="#experiencias" data-i18n="navExperiences">Experiencias</a>
+        <a href="nosotros.html" data-i18n="navAbout">Nosotros</a>
+        <a href="premios.html" data-i18n="navAwards">Premios</a>
+        <a href="licencias.html" data-i18n="navLicenses">Licencias</a>
+        <a href="#galeria" data-i18n="navGallery">Galería</a>
+        <a href="#contacto" data-i18n="navContact">Contacto</a>
+        <a href="#reservar" data-i18n="navReserve">Reservar</a>
+      </div>
+
+      <div class="lang-switcher" aria-label="Selector de idioma">
+        <button class="lang-btn active" type="button" data-lang="es">ES</button>
+        <button class="lang-btn" type="button" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-bg" src="assets/hero-vinicunca.jpg" alt="Viajeros en la Montaña de Colores Vinicunca">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <img class="hero-logo" src="assets/logo-vinicunca.png" alt="Vinicunca Journeys">
+        <p class="eyebrow" data-i18n="heroKicker">Agencia local de aventura en Cusco</p>
+        <h1 id="hero-title" data-i18n="heroTitle">Vinicunca Journeys</h1>
+        <p class="hero-copy" data-i18n="heroCopy">Reserva experiencias únicas en Vinicunca, Ausangate y los Andes de Cusco con atención personalizada, rutas seguras y paisajes inolvidables.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#reservar" data-i18n="reserveNow">Reserva ahora</a>
+          <a class="btn btn-secondary" href="#tours" data-i18n="viewTours">Ver tours</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="Datos destacados">
+        <span><strong>9 rutas</strong> destacadas</span>
+        <span><strong>Full day</strong> y privados</span>
+        <span><strong>Cusco</strong> tours seguros</span>
+      </div>
+    </section>
+
+    <section class="section intro" aria-label="Presentación">
+      <div class="intro-copy">
+        <p class="section-kicker" data-i18n="introKicker">Aventura con respaldo local</p>
+        <h2 data-i18n="introTitle">Reserva tours andinos con información clara antes de viajar.</h2>
+        <a class="btn btn-primary" href="#reservar" data-i18n="reserveNow">Reserva ahora</a>
+      </div>
+      <div class="intro-panel">
+        <img src="assets/experience-culture.jpg" alt="Experiencia cultural andina con Vinicunca Journeys">
+        <p data-i18n="introCopy">Compara paquetes, revisa detalles, elige extras y envía tu solicitud de reserva de forma simple. Todo pensado para que el viajero decida rápido y con confianza.</p>
+      </div>
+    </section>
+
+    <section class="section" id="tours" aria-labelledby="tours-title">
+      <div class="section-heading">
+        <p class="section-kicker" data-i18n="packages">Paquetes turísticos</p>
+        <h2 id="tours-title" data-i18n="featuredTours">Tours destacados</h2>
+      </div>
+      <div class="tour-grid" id="tourGrid"></div>
+    </section>
+
+    <section class="booking-band" id="reservar" aria-labelledby="booking-title">
+      <div class="booking-shell">
+        <div class="booking-info reveal">
+          <p class="section-kicker" data-i18n="bookingKicker">Reserva inteligente</p>
+          <h2 id="booking-title" data-i18n="bookingTitle">Reserva tu próxima aventura</h2>
+          <p data-i18n="bookingCopy">Elige tu tour, fecha, número de viajeros y servicios adicionales. Revisa el total final y envía tu solicitud de reserva en pocos pasos.</p>
+          <ul class="trust-list">
+            <li data-i18n="benefit1">Guías profesionales español / inglés</li>
+            <li data-i18n="benefit2">Oxígeno y botiquín en rutas de altura</li>
+            <li data-i18n="benefit3">Confirmación simulada con resumen completo</li>
+          </ul>
+        </div>
+
+        <form class="booking-card reveal" id="bookingForm" novalidate>
+          <div class="form-grid">
+            <label>
+              <span data-i18n="customerName">Nombre completo</span>
+              <input id="customerName" type="text" placeholder="Nombre del pasajero" data-i18n-placeholder="passenger" required>
+            </label>
+            <label>
+              <span data-i18n="customerPhone">WhatsApp</span>
+              <input id="customerPhone" type="tel" placeholder="+51 999 999 999" required>
+            </label>
+            <label>
+              <span data-i18n="tourLabel">Tour</span>
+              <select id="tourSelect" required></select>
+            </label>
+            <label>
+              <span data-i18n="peopleLabel">Personas</span>
+              <input id="peopleInput" type="number" min="1" max="18" value="2" required>
+            </label>
+            <label>
+              <span data-i18n="dateLabel">Fecha</span>
+              <input id="dateInput" type="date" required>
+            </label>
+            <label>
+              <span data-i18n="paymentLabel">Tipo de pago</span>
+              <select id="paymentMethod" required>
+                <option value="Tarjeta" data-i18n="card">Tarjeta</option>
+                <option value="Yape / Plin" data-i18n="yape">Yape / Plin</option>
+                <option value="Transferencia" data-i18n="transfer">Transferencia</option>
+                <option value="Pago presencial" data-i18n="payInPerson">Pago presencial</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="extras">
+            <legend data-i18n="extras">Servicios extras</legend>
+            <label><input type="checkbox" value="poles"> <span data-i18n="poles">Bastones de trekking</span></label>
+            <label><input type="checkbox" value="private"> <span data-i18n="private">Transporte privado</span></label>
+            <label><input type="checkbox" value="camera"> <span data-i18n="camera">Asistencia fotográfica</span></label>
+            <label><input type="checkbox" value="horse"> <span data-i18n="horse">Caballo opcional</span></label>
+          </fieldset>
+
+          <div class="price-box" aria-live="polite">
+            <div><span data-i18n="subtotal">Subtotal</span><strong id="subtotalText">$0.00</strong></div>
+            <div><span data-i18n="discount">Descuento</span><strong id="discountText">-$0.00</strong></div>
+            <div><span data-i18n="taxes">Impuestos</span><strong id="taxText">$0.00</strong></div>
+            <div class="total"><span data-i18n="total">Total final</span><strong id="totalText">$0.00</strong></div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit" data-i18n="reserveNow">Reservar ahora</button>
+            <button class="btn btn-ghost" type="button" id="resetBtn" data-i18n="clean">Limpiar</button>
+          </div>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section experiences" id="experiencias" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="section-kicker" data-i18n="experiencesKicker">Más que un recorrido</p>
+        <h2 id="experience-title" data-i18n="experiencesTitle">Experiencias que conectan con los Andes</h2>
+      </div>
+      <div class="experience-grid">
+        <article>
+          <img src="assets/experience-culture.jpg" alt="Comunidad andina compartiendo comida tradicional">
+          <h3 data-i18n="cultureTitle">Cultura viva</h3>
+          <p data-i18n="cultureCopy">Encuentros con comunidades, gastronomía local y costumbres andinas.</p>
+        </article>
+        <article>
+          <img src="assets/experience-lodge.jpg" alt="Habitación de hospedaje rural">
+          <h3 data-i18n="lodgeTitle">Alojamiento rural</h3>
+          <p data-i18n="lodgeCopy">Opciones de noche previa cerca de Vinicunca para llegar temprano y sin multitudes.</p>
+        </article>
+        <article>
+          <img src="assets/experience-group.jpg" alt="Grupo de viajeros en montaña">
+          <h3 data-i18n="groupsTitle">Grupos y privados</h3>
+          <p data-i18n="groupsCopy">Rutas organizadas para parejas, familias, grupos pequeños y agencias aliadas.</p>
+        </article>
+      </div>
+      <div class="experience-benefits">
+        <div>
+          <strong data-i18n="localGuides">Guías locales</strong>
+          <span data-i18n="localGuidesCopy">Español e inglés con asistencia durante toda la ruta.</span>
+        </div>
+        <div>
+          <strong data-i18n="daily">Salida diaria</strong>
+          <span data-i18n="dailyCopy">Tours full day, privados y experiencias con alojamiento.</span>
+        </div>
+        <div>
+          <strong data-i18n="fastAttention">Atención rápida</strong>
+          <span data-i18n="fastAttentionCopy">Reserva por WhatsApp y confirmación personalizada.</span>
+        </div>
+        <a class="btn btn-primary" href="#reservar" data-i18n="reserveNow">Reserva ahora</a>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="galeria" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <p class="section-kicker" data-i18n="realPhotos">Fotos reales</p>
+        <h2 id="gallery-title" data-i18n="galleryTitle">Galería de experiencias</h2>
+      </div>
+      <div class="gallery-showcase">
+        <div class="gallery-feature">
+          <img id="galleryFeatureImage" src="assets/gallery/galeria-01.jpg" alt="Experiencia destacada Vinicunca Journeys">
+          <div class="gallery-caption">
+            <span id="galleryCounter">01 / 34</span>
+            <strong data-i18n="galleryStrong">Momentos reales de nuestros tours</strong>
+            <p data-i18n="galleryCopy">Explora paisajes, cultura, aventura y grupos que viajaron con Vinicunca Journeys.</p>
+          </div>
+          <button class="gallery-control prev" type="button" id="galleryPrev" aria-label="Imagen anterior">‹</button>
+          <button class="gallery-control next" type="button" id="galleryNext" aria-label="Imagen siguiente">›</button>
+        </div>
+        <div class="all-gallery" id="allGallery"></div>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="cta-title">
+      <div>
+        <img src="assets/logo-vinicunca.png" alt="Vinicunca Journeys">
+        <h2 id="cta-title" data-i18n="ctaTitle">Listo para vivir Cusco de cerca</h2>
+      </div>
+      <a class="btn btn-primary" href="https://wa.me/?text=Hola%20Vinicunca%20Journeys%2C%20quiero%20reservar%20un%20tour" target="_blank" rel="noopener" data-i18n="whatsappReserve">Reservar por WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacto">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-vinicunca.png" alt="Vinicunca Journeys">
+        <p data-i18n="footerCopy">Operador turístico especializado en experiencias de montaña, cultura y aventura en Cusco.</p>
+        <a class="btn btn-primary" href="https://wa.me/?text=Hola%20Vinicunca%20Journeys%2C%20quiero%20reservar%20un%20tour" target="_blank" rel="noopener" data-i18n="whatsappReserve">Reservar por WhatsApp</a>
+      </div>
+      <div>
+        <h3 data-i18n="explore">Explorar</h3>
+        <a href="#tours" data-i18n="featuredToursLink">Tours destacados</a>
+        <a href="#reservar" data-i18n="reservations">Reservas</a>
+        <a href="#experiencias" data-i18n="navExperiences">Experiencias</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="premios.html">Premios</a>
+        <a href="licencias.html">Licencias</a>
+        <a href="#galeria" data-i18n="navGallery">Galería</a>
+      </div>
+      <div>
+        <h3 data-i18n="contact">Contacto</h3>
+        <p>Cusco, Perú</p>
+        <p>Reservas: +51 999 999 999</p>
+        <p>info@vinicuncajourneys.com</p>
+        <p data-i18n="attention">Atención: 06:00 - 22:00</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <div class="footer-social">
+          <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://wa.me/?text=Hola%20Vinicunca%20Journeys" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="rights">© 2026 Vinicunca Journeys. Todos los derechos reservados.</span>
+      <span data-i18n="trust">Tours seguros | Guías locales | Cusco, Perú</span>
+    </div>
+  </footer>
+
+  <div class="floating-social" aria-label="Accesos rápidos">
+    <a href="https://wa.me/?text=Hola%20Vinicunca%20Journeys%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.7 9.7 0 0 0-8.4 14.6L2.4 22l5.6-1.2A9.7 9.7 0 1 0 12 2Zm0 2a7.7 7.7 0 0 1 0 15.4c-1.3 0-2.6-.3-3.8-1l-.4-.2-2.6.6.6-2.5-.2-.4A7.7 7.7 0 0 1 12 4Zm-3 4.2c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.3 0 1.4 1 2.7 1.1 2.9.1.2 2 3.2 5 4.3 2.4.9 2.9.7 3.4.7.5 0 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.4l-1.8-.9c-.3-.1-.5-.2-.7.2l-.8 1c-.1.2-.3.2-.6.1a6.3 6.3 0 0 1-3.1-2.7c-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.7-.5-.6-.8-.6H9Z"/></svg></a>
+    <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm4.5 3.3a4.7 4.7 0 1 1 0 9.4 4.7 4.7 0 0 1 0-9.4Zm0 2a2.7 2.7 0 1 0 0 5.4 2.7 2.7 0 0 0 0-5.4Zm5-2.6a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z"/></svg></a>
+  </div>
+
+  <dialog class="modal" id="tourModal">
+    <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <dialog class="modal payment-modal" id="paymentModal">
+    <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+    <div id="paymentContent"></div>
+  </dialog>
+
+  <section class="print-area" id="printTicket" aria-label="Boleta de reserva"></section>
+
+<script src="js/tours-data.js"></script>
+   <script src="js/translations.js"></script>
+   <script src="js/script.js"></script>
+</body>
+</html>
